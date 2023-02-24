@@ -1,0 +1,1 @@
+learn haxe or lua im to lazy to write a wiki
